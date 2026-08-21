@@ -1,0 +1,21 @@
+{
+  "watch": [
+    "server.js",
+    "controllers",
+    "routes",
+    "middleware",
+    "services",
+    "StageBypass.js"
+  ],
+  "ignore": [
+    "node_modules/**",
+    "uploads/**",
+    "*.log",
+    "logs/**",
+    "public/**",
+    "dist/**",
+    "build/**"
+  ],
+  "ext": "js,json",
+  "delay": "1000"
+}
